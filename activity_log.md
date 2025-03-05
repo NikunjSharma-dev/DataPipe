@@ -7,3 +7,4 @@
 - `2025-03-03 15:48:04 +0530` — add pdf and docx mime checks
 - `2025-03-03 16:38:48 +0530` — simplify config handling
 - `2025-03-03 17:46:56 +0530` — misc updates
+- `2025-03-05 12:07:51 +0530` — fix incremental sync state check
