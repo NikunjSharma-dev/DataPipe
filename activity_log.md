@@ -8,3 +8,4 @@
 - `2025-03-03 16:38:48 +0530` — simplify config handling
 - `2025-03-03 17:46:56 +0530` — misc updates
 - `2025-03-05 12:07:51 +0530` — fix incremental sync state check
+- `2025-04-02 13:44:59 +0530` — clean up ingestion worker loop
