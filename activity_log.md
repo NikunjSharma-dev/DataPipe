@@ -12,3 +12,4 @@
 - `2025-04-02 14:45:30 +0530` — clean up formatting
 - `2025-04-02 15:01:33 +0530` — add pdf and docx mime checks
 - `2025-04-02 16:11:16 +0530` — fix off-by-one bug
+- `2025-04-02 17:18:41 +0530` — refactor helper logic
