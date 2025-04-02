@@ -10,3 +10,4 @@
 - `2025-03-05 12:07:51 +0530` — fix incremental sync state check
 - `2025-04-02 13:44:59 +0530` — clean up ingestion worker loop
 - `2025-04-02 14:45:30 +0530` — clean up formatting
+- `2025-04-02 15:01:33 +0530` — add pdf and docx mime checks
