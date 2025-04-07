@@ -21,3 +21,4 @@
 - `2025-04-07 13:55:26 +0530` — fix off-by-one bug
 - `2025-04-07 15:06:37 +0530` — minor cleanup
 - `2025-04-07 16:10:56 +0530` — fix incremental sync state check
+- `2025-04-07 17:02:25 +0530` — fix edge case
