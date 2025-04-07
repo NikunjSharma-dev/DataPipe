@@ -15,3 +15,4 @@
 - `2025-04-02 17:18:41 +0530` — refactor helper logic
 - `2025-04-02 17:57:05 +0530` — improve error messages
 - `2025-04-07 11:12:01 +0530` — misc updates
+- `2025-04-07 11:22:57 +0530` — fix incremental sync state check
