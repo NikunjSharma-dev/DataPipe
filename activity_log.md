@@ -17,3 +17,4 @@
 - `2025-04-07 11:12:01 +0530` — misc updates
 - `2025-04-07 11:22:57 +0530` — fix incremental sync state check
 - `2025-04-07 12:10:27 +0530` — clean up formatting
+- `2025-04-07 12:24:50 +0530` — adjust logging output
