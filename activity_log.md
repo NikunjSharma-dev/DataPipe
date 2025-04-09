@@ -28,3 +28,4 @@
 - `2025-04-09 13:21:50 +0530` — fix edge case
 - `2025-04-09 14:24:09 +0530` — add pdf and docx mime checks
 - `2025-04-09 14:30:59 +0530` — refactor helper logic
+- `2025-04-09 15:20:31 +0530` — wip: parser registry refactor
