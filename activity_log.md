@@ -23,3 +23,4 @@
 - `2025-04-07 16:10:56 +0530` — fix incremental sync state check
 - `2025-04-07 17:02:25 +0530` — fix edge case
 - `2025-04-09 11:13:40 +0530` — fix incremental sync state check
+- `2025-04-09 12:31:54 +0530` — fix edge case
