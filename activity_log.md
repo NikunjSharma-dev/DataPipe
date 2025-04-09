@@ -30,3 +30,4 @@
 - `2025-04-09 14:30:59 +0530` — refactor helper logic
 - `2025-04-09 15:20:31 +0530` — wip: parser registry refactor
 - `2025-04-09 15:54:37 +0530` — update todo checklist
+- `2025-04-09 16:49:26 +0530` — tighten validation checks
