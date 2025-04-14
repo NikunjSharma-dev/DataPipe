@@ -33,3 +33,4 @@
 - `2025-04-09 16:49:26 +0530` — tighten validation checks
 - `2025-04-09 16:58:38 +0530` — fix incremental sync state check
 - `2025-04-10 16:10:39 +0530` — minor cleanup
+- `2025-04-14 17:33:54 +0530` — fix off-by-one bug
