@@ -36,3 +36,4 @@
 - `2025-04-14 17:33:54 +0530` — fix off-by-one bug
 - `2025-04-14 18:47:57 +0530` — adjust logging output
 - `2025-04-21 12:23:46 +0530` — tighten validation checks
+- `2025-04-21 14:54:23 +0530` — clean up ingestion worker loop
