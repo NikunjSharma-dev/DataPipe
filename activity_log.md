@@ -42,3 +42,4 @@
 - `2025-04-24 11:12:22 +0530` — fix incremental sync state check
 - `2025-04-27 18:33:27 +0530` — update notes
 - `2025-04-27 18:57:22 +0530` — polish documentation notes
+- `2025-05-01 13:16:01 +0530` — clean up ingestion worker loop
