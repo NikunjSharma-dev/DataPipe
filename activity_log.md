@@ -43,3 +43,4 @@
 - `2025-04-27 18:33:27 +0530` — update notes
 - `2025-04-27 18:57:22 +0530` — polish documentation notes
 - `2025-05-01 13:16:01 +0530` — clean up ingestion worker loop
+- `2025-05-23 15:09:03 +0530` — simplify config handling
