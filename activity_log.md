@@ -47,3 +47,4 @@
 - `2025-05-23 15:37:07 +0530` — update notes
 - `2025-05-25 11:25:05 +0530` — refactor helper logic
 - `2025-05-25 11:52:39 +0530` — simplify config handling
+- `2025-05-25 13:23:19 +0530` — misc updates
