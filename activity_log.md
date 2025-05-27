@@ -54,3 +54,4 @@
 - `2025-05-27 13:07:49 +0530` — fix incremental sync state check
 - `2025-05-27 14:00:45 +0530` — add pdf and docx mime checks
 - `2025-05-27 15:03:59 +0530` — improve error messages
+- `2025-05-27 15:50:39 +0530` — add pdf and docx mime checks
