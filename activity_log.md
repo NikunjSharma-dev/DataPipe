@@ -50,3 +50,4 @@
 - `2025-05-25 13:23:19 +0530` — misc updates
 - `2025-05-25 14:39:05 +0530` — minor cleanup
 - `2025-05-27 11:20:30 +0530` — wip: parser registry refactor
+- `2025-05-27 12:21:01 +0530` — add pdf and docx mime checks
