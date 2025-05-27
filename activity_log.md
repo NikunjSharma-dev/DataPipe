@@ -55,3 +55,4 @@
 - `2025-05-27 14:00:45 +0530` — add pdf and docx mime checks
 - `2025-05-27 15:03:59 +0530` — improve error messages
 - `2025-05-27 15:50:39 +0530` — add pdf and docx mime checks
+- `2025-05-27 16:58:24 +0530` — clean up formatting
