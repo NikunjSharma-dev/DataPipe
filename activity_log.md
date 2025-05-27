@@ -57,3 +57,4 @@
 - `2025-05-27 15:50:39 +0530` — add pdf and docx mime checks
 - `2025-05-27 16:58:24 +0530` — clean up formatting
 - `2025-05-27 17:36:44 +0530` — fix incremental sync state check
+- `2025-05-27 18:46:34 +0530` — add benchmark notes
