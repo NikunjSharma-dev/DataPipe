@@ -64,3 +64,4 @@
 - `2025-05-30 16:21:11 +0530` — clean up formatting
 - `2025-05-30 16:26:08 +0530` — add benchmark notes
 - `2025-06-02 15:56:32 +0530` — simplify config handling
+- `2025-06-02 17:03:01 +0530` — improve error messages
