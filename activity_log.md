@@ -65,3 +65,4 @@
 - `2025-05-30 16:26:08 +0530` — add benchmark notes
 - `2025-06-02 15:56:32 +0530` — simplify config handling
 - `2025-06-02 17:03:01 +0530` — improve error messages
+- `2025-06-04 15:40:10 +0530` — add pdf and docx mime checks
