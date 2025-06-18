@@ -66,3 +66,4 @@
 - `2025-06-02 15:56:32 +0530` — simplify config handling
 - `2025-06-02 17:03:01 +0530` — improve error messages
 - `2025-06-04 15:40:10 +0530` — add pdf and docx mime checks
+- `2025-06-18 15:01:41 +0530` — reorganize module structure
