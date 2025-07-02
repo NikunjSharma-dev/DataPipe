@@ -73,3 +73,4 @@
 - `2025-06-26 14:20:29 +0530` — simplify config handling
 - `2025-07-02 13:57:37 +0530` — update todo checklist
 - `2025-07-02 14:54:46 +0530` — fix incremental sync state check
+- `2025-07-02 16:05:19 +0530` — clean up ingestion worker loop
