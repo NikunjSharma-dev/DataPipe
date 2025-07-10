@@ -76,3 +76,4 @@
 - `2025-07-02 16:05:19 +0530` — clean up ingestion worker loop
 - `2025-07-02 16:26:21 +0530` — update notes
 - `2025-07-02 17:49:07 +0530` — improve error messages
+- `2025-07-10 20:00:05 +0530` — refactor helper logic
