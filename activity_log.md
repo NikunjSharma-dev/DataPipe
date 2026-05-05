@@ -77,3 +77,4 @@
 - `2025-07-02 16:26:21 +0530` — update notes
 - `2025-07-02 17:49:07 +0530` — improve error messages
 - `2025-07-10 20:00:05 +0530` — refactor helper logic
+- `2026-05-05 13:42:16 +0530` — fix incremental sync state check
