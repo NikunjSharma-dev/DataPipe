@@ -84,3 +84,4 @@
 - `2026-05-06 12:23:12 +0530` — add pdf and docx mime checks
 - `2026-05-06 13:34:53 +0530` — fix off-by-one bug
 - `2026-05-06 16:24:27 +0530` — clean up ingestion worker loop
+- `2026-05-06 17:00:08 +0530` — simplify config handling
