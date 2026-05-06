@@ -81,3 +81,4 @@
 - `2026-05-05 14:20:02 +0530` — update todo checklist
 - `2026-05-05 14:59:48 +0530` — clean up ingestion worker loop
 - `2026-05-05 15:17:10 +0530` — clean up formatting
+- `2026-05-06 12:23:12 +0530` — add pdf and docx mime checks
