@@ -85,3 +85,4 @@
 - `2026-05-06 13:34:53 +0530` — fix off-by-one bug
 - `2026-05-06 16:24:27 +0530` — clean up ingestion worker loop
 - `2026-05-06 17:00:08 +0530` — simplify config handling
+- `2026-05-06 17:13:52 +0530` — fix off-by-one bug
