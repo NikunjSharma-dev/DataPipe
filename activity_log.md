@@ -87,3 +87,4 @@
 - `2026-05-06 17:00:08 +0530` — simplify config handling
 - `2026-05-06 17:13:52 +0530` — fix off-by-one bug
 - `2026-05-06 17:35:23 +0530` — reorganize module structure
+- `2026-05-07 17:56:39 +0530` — update todo checklist
