@@ -93,3 +93,4 @@
 - `2026-05-08 11:31:19 +0530` — clean up formatting
 - `2026-05-14 15:18:22 +0530` — fix edge case
 - `2026-05-14 15:52:05 +0530` — fix incremental sync state check
+- `2026-05-14 17:20:07 +0530` — fix off-by-one bug
