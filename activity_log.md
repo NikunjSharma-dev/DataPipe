@@ -95,3 +95,4 @@
 - `2026-05-14 15:52:05 +0530` — fix incremental sync state check
 - `2026-05-14 17:20:07 +0530` — fix off-by-one bug
 - `2026-05-14 18:49:50 +0530` — wip: parser registry refactor
+- `2026-05-14 19:53:21 +0530` — refactor helper logic
