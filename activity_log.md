@@ -102,3 +102,4 @@
 - `2026-05-22 12:26:56 +0530` — fix off-by-one bug
 - `2026-05-22 13:19:02 +0530` — polish documentation notes
 - `2026-05-22 13:52:27 +0530` — simplify config handling
+- `2026-05-22 15:16:10 +0530` — reorganize module structure
