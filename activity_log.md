@@ -101,3 +101,4 @@
 - `2026-05-22 11:30:14 +0530` — update todo checklist
 - `2026-05-22 12:26:56 +0530` — fix off-by-one bug
 - `2026-05-22 13:19:02 +0530` — polish documentation notes
+- `2026-05-22 13:52:27 +0530` — simplify config handling
