@@ -99,3 +99,4 @@
 - `2026-05-22 11:00:24 +0530` — add benchmark notes
 - `2026-05-22 11:24:45 +0530` — minor cleanup
 - `2026-05-22 11:30:14 +0530` — update todo checklist
+- `2026-05-22 12:26:56 +0530` — fix off-by-one bug
