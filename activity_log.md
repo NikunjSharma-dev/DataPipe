@@ -96,3 +96,4 @@
 - `2026-05-14 17:20:07 +0530` — fix off-by-one bug
 - `2026-05-14 18:49:50 +0530` — wip: parser registry refactor
 - `2026-05-14 19:53:21 +0530` — refactor helper logic
+- `2026-05-22 11:00:24 +0530` — add benchmark notes
