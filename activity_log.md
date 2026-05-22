@@ -97,3 +97,4 @@
 - `2026-05-14 18:49:50 +0530` — wip: parser registry refactor
 - `2026-05-14 19:53:21 +0530` — refactor helper logic
 - `2026-05-22 11:00:24 +0530` — add benchmark notes
+- `2026-05-22 11:24:45 +0530` — minor cleanup
