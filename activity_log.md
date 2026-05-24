@@ -106,3 +106,4 @@
 - `2026-05-24 11:46:11 +0530` — clean up ingestion worker loop
 - `2026-05-24 12:20:24 +0530` — tighten validation checks
 - `2026-05-24 12:27:04 +0530` — fix incremental sync state check
+- `2026-05-24 12:38:10 +0530` — simplify config handling
