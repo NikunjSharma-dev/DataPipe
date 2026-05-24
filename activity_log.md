@@ -108,3 +108,4 @@
 - `2026-05-24 12:27:04 +0530` — fix incremental sync state check
 - `2026-05-24 12:38:10 +0530` — simplify config handling
 - `2026-05-24 13:27:02 +0530` — minor cleanup
+- `2026-05-24 13:41:53 +0530` — add pdf and docx mime checks
