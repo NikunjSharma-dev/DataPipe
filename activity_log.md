@@ -107,3 +107,4 @@
 - `2026-05-24 12:20:24 +0530` — tighten validation checks
 - `2026-05-24 12:27:04 +0530` — fix incremental sync state check
 - `2026-05-24 12:38:10 +0530` — simplify config handling
+- `2026-05-24 13:27:02 +0530` — minor cleanup
