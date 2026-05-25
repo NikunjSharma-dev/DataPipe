@@ -116,3 +116,4 @@
 - `2026-05-25 18:04:25 +0530` — update todo checklist
 - `2026-05-25 18:46:48 +0530` — minor cleanup
 - `2026-05-25 19:05:28 +0530` — misc updates
+- `2026-05-25 20:25:43 +0530` — add pdf and docx mime checks
