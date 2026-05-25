@@ -109,3 +109,4 @@
 - `2026-05-24 12:38:10 +0530` — simplify config handling
 - `2026-05-24 13:27:02 +0530` — minor cleanup
 - `2026-05-24 13:41:53 +0530` — add pdf and docx mime checks
+- `2026-05-25 15:32:22 +0530` — update notes
