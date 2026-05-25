@@ -118,3 +118,4 @@
 - `2026-05-25 19:05:28 +0530` — misc updates
 - `2026-05-25 20:25:43 +0530` — add pdf and docx mime checks
 - `2026-05-25 20:32:02 +0530` — add benchmark notes
+- `2026-05-25 21:06:54 +0530` — clean up formatting
