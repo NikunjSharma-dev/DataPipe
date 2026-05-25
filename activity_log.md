@@ -110,3 +110,4 @@
 - `2026-05-24 13:27:02 +0530` — minor cleanup
 - `2026-05-24 13:41:53 +0530` — add pdf and docx mime checks
 - `2026-05-25 15:32:22 +0530` — update notes
+- `2026-05-25 16:03:24 +0530` — fix off-by-one bug
