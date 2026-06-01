@@ -121,3 +121,4 @@
 - `2026-05-25 21:06:54 +0530` — clean up formatting
 - `2026-05-29 13:41:33 +0530` — clean up ingestion worker loop
 - `2026-05-29 14:26:48 +0530` — simplify config handling
+- `2026-06-01 13:41:09 +0530` — wip: parser registry refactor
