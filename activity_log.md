@@ -125,3 +125,4 @@
 - `2026-06-01 15:07:40 +0530` — adjust logging output
 - `2026-06-01 16:21:19 +0530` — add pdf and docx mime checks
 - `2026-06-15 15:33:02 +0530` — fix incremental sync state check
+- `2026-06-15 16:14:54 +0530` — misc updates
