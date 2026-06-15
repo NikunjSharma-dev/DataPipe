@@ -124,3 +124,4 @@
 - `2026-06-01 13:41:09 +0530` — wip: parser registry refactor
 - `2026-06-01 15:07:40 +0530` — adjust logging output
 - `2026-06-01 16:21:19 +0530` — add pdf and docx mime checks
+- `2026-06-15 15:33:02 +0530` — fix incremental sync state check
