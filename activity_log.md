@@ -126,3 +126,4 @@
 - `2026-06-01 16:21:19 +0530` — add pdf and docx mime checks
 - `2026-06-15 15:33:02 +0530` — fix incremental sync state check
 - `2026-06-15 16:14:54 +0530` — misc updates
+- `2026-06-18 12:47:06 +0530` — minor cleanup
