@@ -127,3 +127,4 @@
 - `2026-06-15 15:33:02 +0530` — fix incremental sync state check
 - `2026-06-15 16:14:54 +0530` — misc updates
 - `2026-06-18 12:47:06 +0530` — minor cleanup
+- `2026-06-22 15:38:16 +0530` — reorganize module structure
