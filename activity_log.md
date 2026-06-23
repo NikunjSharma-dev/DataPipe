@@ -128,3 +128,4 @@
 - `2026-06-15 16:14:54 +0530` — misc updates
 - `2026-06-18 12:47:06 +0530` — minor cleanup
 - `2026-06-22 15:38:16 +0530` — reorganize module structure
+- `2026-06-23 11:26:32 +0530` — polish documentation notes
