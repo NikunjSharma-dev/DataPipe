@@ -130,3 +130,4 @@
 - `2026-06-22 15:38:16 +0530` — reorganize module structure
 - `2026-06-23 11:26:32 +0530` — polish documentation notes
 - `2026-06-23 11:39:50 +0530` — add pdf and docx mime checks
+- `2026-06-23 12:22:16 +0530` — clean up ingestion worker loop
