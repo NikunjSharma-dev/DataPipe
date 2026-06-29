@@ -134,3 +134,4 @@
 - `2026-06-23 13:32:45 +0530` — fix edge case
 - `2026-06-23 14:13:05 +0530` — refactor helper logic
 - `2026-06-23 14:25:37 +0530` — misc updates
+- `2026-06-29 20:17:52 +0530` — wip: parser registry refactor
