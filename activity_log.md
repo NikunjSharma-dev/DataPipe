@@ -136,3 +136,4 @@
 - `2026-06-23 14:25:37 +0530` — misc updates
 - `2026-06-29 20:17:52 +0530` — wip: parser registry refactor
 - `2026-07-02 10:21:39 +0530` — adjust logging output
+- `2026-07-02 12:01:50 +0530` — clean up ingestion worker loop
