@@ -139,3 +139,4 @@
 - `2026-07-02 12:01:50 +0530` — clean up ingestion worker loop
 - `2026-07-02 12:09:38 +0530` — add pdf and docx mime checks
 - `2026-07-02 12:26:35 +0530` — misc updates
+- `2026-07-09 11:12:35 +0530` — wip: parser registry refactor
