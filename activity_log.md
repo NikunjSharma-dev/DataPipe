@@ -141,3 +141,4 @@
 - `2026-07-02 12:26:35 +0530` — misc updates
 - `2026-07-09 11:12:35 +0530` — wip: parser registry refactor
 - `2026-07-09 11:52:55 +0530` — clean up ingestion worker loop
+- `2026-07-09 12:05:48 +0530` — misc updates
